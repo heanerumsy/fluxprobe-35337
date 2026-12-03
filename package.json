@@ -1,0 +1,8 @@
+{
+  "name": "fluxprobe-35337",
+  "version": "1.0.0",
+  "description": "probe",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "license": "MIT"
+}
